@@ -409,9 +409,10 @@ Source data may be requested from the custodians: the Uganda Ministry of Health 
 ## 12. Ethics and responsible use
 
 This system processes aggregate district-week counts; no patient-identifiable records are stored in
-this repository. Research Ethics Committee approval and written Ministry of Health research
-authorisation are **pending** at the time of writing; this repository does not establish an ethics
-exemption or publication clearance.
+this repository. The Uganda Christian University Research Ethics Committee approved the study
+through expedited review (reference **UCUREC-2026-22**, approval dated 19 November 2026, valid to
+19 November 2027). Written Ministry of Health research authorisation has also been obtained. This
+repository does not itself establish publication clearance.
 
 Forecasts are decision-support outputs: an elevated risk category identifies districts for review and
 does not confirm an outbreak or trigger automatic action. Ministry of Health identifiers describe the
